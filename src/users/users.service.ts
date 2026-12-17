@@ -56,7 +56,7 @@ export class UsersService {
 
     const { password, ...result } = userObject;
 
-     return newUser;
+     return result;
   }
 
 
